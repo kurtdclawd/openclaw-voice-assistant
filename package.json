@@ -1,0 +1,18 @@
+{
+  "name": "simple-voice-server",
+  "version": "1.0.0",
+  "description": "Simple reliable voice assistant server with ElevenLabs Rachel voice",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "twilio": "^4.19.0",
+    "node-fetch": "^2.7.0"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}
